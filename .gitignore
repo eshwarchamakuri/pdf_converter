@@ -1,0 +1,27 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Python virtual environment
+.venv/
+venv/
+
+# Node.js dependencies
+node_modules/
+
+# Frontend build files
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Temporary uploaded PDFs
+backend/uploads/
+
+# Generated PDF files
+backend/outputs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
